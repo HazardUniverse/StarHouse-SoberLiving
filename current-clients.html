@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Current Clients - StarHouse</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="js/forms.js"></script>
+  <script defer src="js/calendar.js"></script>
+</head>
+<body>
+  <header><h1>Current Clients</h1></header>
+  <main>
+    <section>
+      <h2>Pay Your Bill</h2>
+      <ul>
+        <li><a id="pay-apple" href="#" target="_blank">Apple Pay</a></li>
+        <li><a id="pay-zelle" href="#" target="_blank">Zelle</a></li>
+        <li><a id="pay-paypal" href="#" target="_blank">PayPal</a></li>
+        <li><a id="pay-cashapp" href="#" target="_blank">Cash App</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Report a Repair</h2>
+      <form id="repair-form">
+        <input name="clientName" type="text" placeholder="Your name" required/>
+        <input name="location" type="text" placeholder="Location (e.g., kitchen sink)" required/>
+        <textarea name="description" placeholder="Describe the issue" required></textarea>
+        <select name="priority" required>
+          <option value="low">Low</option>
+          <option value="normal">Normal</option>
+          <option value="urgent">Urgent</option>
+        </select>
+        <button type="submit">Submit Repair Request</button>
+      </form>
+      <div id="repair-status"></div>
+      <div id="repair-list"></div>
+    </section>
+
+    <section>
+      <h2>House Calendar</h2>
+      <div id="calendar-feed">
+        <p>Announcements, adventures, expectations, and words of wisdom will appear here.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

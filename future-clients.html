@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Future Clients - StarHouse</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="js/tour.js"></script>
+  <script defer src="js/forms.js"></script>
+</head>
+<body>
+  <header><h1>Future Clients</h1></header>
+  <main>
+    <section>
+      <h2>Virtual Tour</h2>
+      <div id="tour">
+        <p>Welcome to StarHouse. Choose where to explore:</p>
+        <button data-node="entry">Entryway</button>
+        <button data-node="living">Living Room</button>
+        <button data-node="kitchen">Kitchen</button>
+        <button data-node="garden">Garden</button>
+        <div id="tour-content"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How Did You Find Us?</h2>
+      <form id="source-form">
+        <label><input type="radio" name="source" value="Instagram"> Instagram</label>
+        <label><input type="radio" name="source" value="Craigslist"> Craigslist</label>
+        <label><input type="radio" name="source" value="Referral"> Referral</label>
+        <label><input type="radio" name="source" value="Search"> Web Search</label>
+        <label><input type="radio" name="source" value="Other"> Other</label>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="source-status"></p>
+    </section>
+
+    <section>
+      <h2>FAQ & Rules</h2>
+      <ul>
+        <li><strong>Curfew:</strong> 10pm weekdays / 12am weekends.</li>
+        <li><strong>Substance policy:</strong> Zero-tolerance; random testing.</li>
+        <li><strong>Community:</strong> Weekly meetings; shared chores.</li>
+        <li><strong>Guests:</strong> Registered during daytime hours only.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>History & Alumni Testimonials</h2>
+      <blockquote>“StarHouse helped me rebuild—steady, honest, accountable.” — A.S.</blockquote>
+      <blockquote>“Community that shows up. Structure that holds.” — R.M.</blockquote>
+    </section>
+
+    <section>
+      <h2>Admissions & Walkthrough Scheduling</h2>
+      <form id="admissions-form">
+        <input name="name" type="text" placeholder="Full Name" required/>
+        <input name="email" type="email" placeholder="Email" required/>
+        <input name="phone" type="tel" placeholder="Phone"/>
+        <input name="preferredDate" type="date" placeholder="Preferred Walkthrough Date"/>
+        <textarea name="notes" placeholder="Brief notes (optional)"></textarea>
+        <button type="submit">Start Admissions</button>
+      </form>
+      <p id="admissions-status"></p>
+    </section>
+  </main>
+</body>
+</html>
